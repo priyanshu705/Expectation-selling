@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn the Expectation Selling Model, Business Blueprint and Sales Closing strategies to create stronger sales conversations and predictable business growth with 10X Business Club.">
+<title>Expectation Selling Model | 10X Business Blueprint Workshop</title>
+<!-- Meta Pixel Code -->
+<script>
+  const META_PIXEL_ID = "YOUR_META_PIXEL_ID";
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  if(META_PIXEL_ID !== "YOUR_META_PIXEL_ID") {
+    fbq('init', META_PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=YOUR_META_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#050505; --bg2:#0b0b0b; --card:#111111; --card2:#151515;
+  --gold:#d8ad45; --gold2:#f3d27a; --white:#f7f5ef; --muted:#a6a29a;
+  --line:rgba(255,255,255,.09); --green:#8dd48b;
+  --max:1180px; --radius:22px;
+}
+.card-media {
+  width: calc(100% + 56px);
+  margin: 0 -28px 24px -28px;
+  display: block;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;width:100%;max-width:100%;overflow-x:hidden}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.6;overflow-x:hidden;width:100%;max-width:100%}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+.container{width:min(var(--max),calc(100% - 36px));margin:auto}
+.section{padding:95px 0;position:relative}
+.section-dark{background:linear-gradient(180deg,#080808,#0d0d0d)}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.08}
+h1{font-size:clamp(44px,6vw,78px);letter-spacing:-3px}
+h2{font-size:clamp(34px,4.5vw,56px);letter-spacing:-2px}
+h3{font-size:22px}
+.gold{color:var(--gold2)}
+.muted{color:var(--muted)}
+.center{text-align:center}
+.small{font-size:14px;color:var(--muted)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 26px;border-radius:999px;border:1px solid rgba(216,173,69,.55);
+  background:linear-gradient(135deg,#e7bd59,#b88726);color:#080808;font-weight:800;
+  box-shadow:0 10px 35px rgba(216,173,69,.16);transition:.25s;cursor:pointer
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 45px rgba(216,173,69,.28)}
+.btn.secondary{background:transparent;color:var(--white);box-shadow:none}
+.btn.secondary:hover{border-color:var(--gold);color:var(--gold2)}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(5,5,5,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center}
+.logo img{max-height:40px;width:auto;object-fit:contain}
+.navlinks{display:flex;gap:25px;color:#bbb;font-size:14px}
+.navlinks a:hover{color:white}
+.nav .btn{padding:11px 18px;font-size:13px}
+
+.hero{
+  min-height:calc(100vh - 72px);display:flex;align-items:center;
+  background:
+   radial-gradient(circle at 72% 35%,rgba(216,173,69,.25),transparent 28%),
+   radial-gradient(circle at 10% 80%,rgba(216,173,69,.15),transparent 25%),
+   linear-gradient(135deg,rgba(5,5,5,0.94) 10%,rgba(14,12,8,0.92) 100%);
+  overflow:hidden;position:relative
+}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(216,173,69,.13);border-radius:50%;right:-170px;top:80px;box-shadow:0 0 0 50px rgba(216,173,69,.018),0 0 0 100px rgba(216,173,69,.012)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center;position:relative;z-index:2}
+.hero-copy p{font-size:19px;color:#bbb;max-width:680px;margin:24px 0 30px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:9px 13px;border-radius:999px;font-size:12px;color:#ddd;margin-bottom:22px}
+.dot{width:7px;height:7px;border-radius:50%;background:#76d67b;box-shadow:0 0 12px #76d67b}
+.event-card{background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.45);backdrop-filter:blur(10px)}
+.event-card h3{font-size:28px;margin-bottom:22px}
+.event-row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.event-item{padding:18px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:16px}
+.event-item b{display:block;color:var(--gold2);font-size:11px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:5px}
+.event-item span{font-size:16px}
+.price{display:flex;align-items:end;gap:12px;margin:25px 0}
+.price strong{font-size:42px;font-family:Manrope;color:var(--gold2)}
+.price s{color:#777;font-size:18px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#85827c;font-size:12px}
+.trust span:before{content:"✓";color:var(--gold);margin-right:6px}
+
+.section-head{max-width:760px;margin:0 auto 48px}
+.section-head p{margin-top:15px;color:var(--muted);font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:linear-gradient(145deg,#121212,#0b0b0b);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(216,173,69,.35)}
+.icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:rgba(216,173,69,.09);color:var(--gold2);font-size:22px;margin-bottom:18px}
+.card p{color:var(--muted);margin-top:9px;font-size:15px}
+.pill{display:inline-block;padding:5px 9px;border-radius:8px;background:rgba(216,173,69,.1);color:var(--gold2);font-size:11px;font-weight:800;margin-bottom:14px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.checklist{display:grid;gap:14px;margin-top:28px}
+.check{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}
+.check i{font-style:normal;color:var(--gold2);font-weight:800}
+.check b{display:block}
+.check span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.transform{border:1px solid rgba(216,173,69,.22);border-radius:28px;padding:28px;background:radial-gradient(circle at 80% 20%,rgba(216,173,69,.12),transparent 35%),#10100e}
+.transform .arrow{display:grid;place-items:center;font-size:28px;color:var(--gold2);margin:14px 0}
+
+.bonus{
+  border:1px solid rgba(216,173,69,.28);border-radius:28px;padding:45px;
+  background:
+   linear-gradient(135deg,rgba(216,173,69,.22),rgba(16,16,16,0.92) 60%,#101010),
+   url('playbook_blueprint_1786526378194.png') center/cover;
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;
+  position:relative; overflow:hidden;
+}
+.bonus .tag{color:#111;background:var(--gold2);padding:7px 12px;border-radius:999px;font-weight:900;font-size:11px;display:inline-block;margin-bottom:15px}
+.seats{font-weight:800;color:#ffce65}.seats span{color:#fff}
+
+.lesson{position:relative;overflow:hidden}
+.lesson-number{font-size:64px;font-family:Manrope;color:rgba(216,173,69,.12);position:absolute;right:20px;top:10px;font-weight:800}
+.lesson ul{list-style:none;margin-top:18px;display:grid;gap:9px}
+.lesson li{color:#aaa;font-size:14px;padding-left:19px;position:relative}
+.lesson li:before{content:"→";position:absolute;left:0;color:var(--gold2)}
+
+.testimonials{position:relative}
+.slider{overflow:hidden}
+.slides{display:flex;transition:transform .5s ease}
+.slide{min-width:100%;padding:5px}
+.quote{font-family:Manrope;font-size:clamp(21px,3vw,31px);line-height:1.3;color:#eee;max-width:900px;margin:0 auto 26px}
+.person{color:var(--gold2);font-weight:800}.location{color:#777;font-size:13px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:25px}
+.dotbtn{width:8px;height:8px;border-radius:50%;border:0;background:#555;cursor:pointer}.dotbtn.active{background:var(--gold2);width:25px;border-radius:8px}
+
+.mentor{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}
+.portrait{
+  min-height:500px;border-radius:30px;border:1px solid var(--line);
+  background:
+   radial-gradient(circle at 50% 35%,rgba(216,173,69,.35),transparent 17%),
+   radial-gradient(circle at 50% 48%,#332817 0 18%,transparent 18.5%),
+   linear-gradient(145deg,#17120a,#070707 60%);
+  position:relative;overflow:hidden
+}
+/* .portrait:before{content:"";position:absolute;width:230px;height:330px;border-radius:48% 48% 20% 20%;background:linear-gradient(145deg,#191919,#080808);left:50%;transform:translateX(-50%);bottom:-40px;box-shadow:0 -170px 0 -85px #201a12} */
+.portrait-label{position:absolute;left:22px;bottom:20px;background:rgba(0,0,0,.6);border:1px solid var(--line);padding:11px 14px;border-radius:12px;font-size:12px;color:#ccc}
+.specialties{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}
+.specialty{padding:13px;border:1px solid var(--line);border-radius:13px;color:#bbb;font-size:13px}
+.specialty:before{content:"✓";color:var(--gold2);margin-right:7px}
+
+.final{
+  text-align:center;background:
+   radial-gradient(circle at 50% 0%,rgba(216,173,69,.17),transparent 42%),
+   linear-gradient(180deg,#0e0d0a,#050505)
+}
+.final h2{max-width:800px;margin:auto}
+.final p{max-width:620px;margin:18px auto 28px;color:#aaa}
+.countdown{display:flex;justify-content:center;gap:10px;margin:25px 0}
+.timebox{min-width:75px;padding:12px 8px;background:#101010;border:1px solid var(--line);border-radius:14px}
+.timebox b{display:block;font-size:25px;color:var(--gold2);font-family:Manrope}.timebox span{font-size:10px;color:#777;text-transform:uppercase}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:#666;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.floating{position:fixed;right:20px;bottom:20px;z-index:40}
+.floating .btn{padding:13px 19px;font-size:13px}
+
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(10px);display:none;place-items:center;z-index:100;padding:20px}
+.modal.open{display:grid}
+.modal-box{width:min(480px,100%);background:#111;border:1px solid rgba(216,173,69,.35);border-radius:24px;padding:30px;position:relative}
+.checkout-modal-box{width:min(650px,100%);height:min(800px,90vh);display:flex;flex-direction:column;padding:30px}
+.checkout-modal-content{flex:1;overflow:hidden;border-radius:12px;background:#fff;position:relative}
+.checkout-iframe{width:100%;height:100%;border:none;display:block}
+.close{position:absolute;right:17px;top:14px;background:none;border:0;color:#aaa;font-size:26px;cursor:pointer}
+.form{display:grid;gap:12px;margin-top:20px}.form input{width:100%;padding:14px 15px;border-radius:12px;border:1px solid var(--line);background:#080808;color:#fff;outline:none}.form input:focus{border-color:var(--gold)}
+.form button{border:0;margin-top:4px}
+.note{font-size:11px;color:#666;margin-top:10px;text-align:center}
+
+@media(max-width:900px){
+ .hero-grid,.split,.mentor{grid-template-columns:1fr}
+ .hero{padding:75px 0}
+ .hero-grid{gap:35px}
+ .grid3{grid-template-columns:1fr 1fr}
+ .portrait{min-height:390px}
+ .bonus{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .card-media {
+   width: calc(100% + 40px);
+   margin: 0 -20px 24px -20px;
+ }
+ .container{width:min(100% - 24px,var(--max))}
+ .section{padding:68px 0}
+ .navlinks{display:none}
+ h1{letter-spacing:-2px}
+ .hero-copy p{font-size:16px}
+ .event-row,.grid3,.grid2,.specialties{grid-template-columns:1fr}
+ .event-card{padding:20px}
+ .bonus{padding:28px 22px}
+ .timebox{min-width:61px}
+ .floating{left:12px;right:12px;bottom:12px}.floating .btn{width:100%}
+ .portrait{min-height:340px}
+ .checkout-modal-box{padding:15px;height:95vh}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="logo" href="#top">
+      <img src="logo.png" alt="10X Business Club">
+    </a>
+    <nav class="navlinks">
+      <a href="#framework">Expectation Selling</a><a href="#learn">Sales Closing</a><a href="#results">Results</a><a href="#mentor">Mentor</a>
+    </nav>
+    <button class="btn" onclick="openModal()">JOIN NOW</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <div class="badge"><span class="dot"></span> LIVE BUSINESS BLUEPRINT WORKSHOP</div>
+      <div class="eyebrow">EXPECTATION SELLING MODEL</div>
+      <h1>Stop Selling Features.<br>Start Selling <span class="gold">Expectations.</span></h1>
+      <p>Learn the Expectation Selling Model to understand what your prospects really expect, close the gap between expectation and outcome, and create the confidence needed to make buying decisions.</p>
+      <p style="font-size: 15px; margin-top: -20px; margin-bottom: 25px;">Inside the workshop: Expectation Selling Model + Business Blueprint + Sales Closing Mastermind + Systems.</p>
+      <div class="pill" style="margin-bottom: 25px;">THE NEW WAY TO SELL HIGH-TICKET SERVICES</div>
+      <div class="hero-actions">
+        <button class="btn" onclick="openModal()">JOIN NOW <span>→</span></button>
+        <a class="btn secondary" href="#learn">SEE WHAT YOU'LL LEARN</a>
+      </div>
+      <div class="trust"><span>Hindi + English</span><span>Live on Zoom</span><span>Limited seats</span></div>
+    </div>
+
+    <div class="event-card reveal" style="padding-top: 0; overflow: hidden;">
+      <div class="card-media" style="border-bottom: 1px solid var(--line); margin-bottom: 20px;">
+        <img src="workshop_audience_1786526343236.png" style="width: 100%; height: 160px; object-fit: cover; opacity: 0.85;" alt="Workshop Audience">
+      </div>
+      <span class="pill">EXPECTATION SELLING MODEL WORKSHOP</span>
+      <h3>Reserve Your Seat</h3>
+      <p style="font-size: 14px; color: var(--muted); margin-top: -12px; margin-bottom: 22px;">Learn the framework behind expectation-led selling and stronger sales conversations.</p>
+      <div class="event-row">
+        <div class="event-item"><b>Date</b><span>19 August 2026</span></div>
+        <div class="event-item"><b>Time</b><span>07:00 PM</span></div>
+        <div class="event-item"><b>Location</b><span>Zoom</span></div>
+        <div class="event-item"><b>Language</b><span>Hindi + English</span></div>
+      </div>
+      <div style="color: #ddd; font-size: 13px; margin-top: 25px; margin-bottom: -15px;">Includes <span class="gold">Expectation Selling Model</span></div>
+      <div class="price"><strong>99</strong><s>₹1,999</s></div>
+      <button class="btn" style="width:100%" onclick="openModal()">CLAIM MY SEAT →</button>
+      <p class="small" style="text-align:center;margin-top:12px">Only 50 seats left for quality interaction.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="problem">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">THE SALES PROBLEM</div>
+      <h2>Why Prospects Don't Buy —<br><span class="gold">Even When They Need What You Sell</span></h2>
+      <p>If you're having great conversations but struggling to close, it's often an expectation problem.</p>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="icon">✕</div><h3>Feature-Focused Selling</h3><p>You explain features and deliverables before understanding the client's actual expectations.</p></div>
+      <div class="card reveal"><div class="icon">⚠</div><h3>Uncertain Value</h3><p>The buyer doesn't understand the journey required to achieve their outcome, making the offer feel misaligned.</p></div>
+      <div class="card reveal"><div class="icon">↻</div><h3>Delayed Decisions</h3><p>Because expectations were never aligned, conversations end with "Let me think" or "I'll get back to you".</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="results">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow">THE SHIFT</div>
+      <h2>From Expectation Gap to <span class="gold">Decision Confidence.</span></h2>
+      <div class="checklist">
+        <div class="check"><i>✕</i><div><b>Unclear expectations</b><span>Client doesn't clearly know what to expect.</span></div></div>
+        <div class="check"><i>✕</i><div><b>Feature-focused conversation</b><span>You explain deliverables instead of outcomes.</span></div></div>
+        <div class="check"><i>✕</i><div><b>Expectation mismatch</b><span>They want one thing, you sell another.</span></div></div>
+        <div class="check"><i>✕</i><div><b>Uncertain value</b><span>The offer feels too expensive.</span></div></div>
+        <div class="check"><i>✕</i><div><b>Delayed decision</b><span>"I'll get back to you."</span></div></div>
+      </div>
+    </div>
+    <div class="transform reveal" style="padding-top: 0; overflow: hidden;">
+      <div class="card-media" style="position: relative;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #10100e 100%);"></div>
+        <img src="success_result_1786526421698.png" style="width: 100%; height: 220px; object-fit: cover; object-position: center top; opacity: 0.85;" alt="Decision Confidence">
+      </div>
+      <span class="pill">AFTER EXPECTATION SELLING</span>
+      <h3 style="font-size:30px">You create confidence and clarity.</h3>
+      <div class="arrow">↓</div>
+      <div class="check"><i>✓</i><div><b>Understand expectations</b><span>You know exactly what they want.</span></div></div>
+      <div class="check"><i>✓</i><div><b>Identify the gap</b><span>You see what they need to learn.</span></div></div>
+      <div class="check"><i>✓</i><div><b>Align the outcome</b><span>You connect your offer to their goals.</span></div></div>
+      <div class="check"><i>✓</i><div><b>Clarify value</b><span>The price makes complete sense.</span></div></div>
+      <div class="check"><i>✓</i><div><b>Create decision confidence</b><span>They are ready to buy.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="framework">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">THE EXPECTATION SELLING MODEL</div>
+      <h2>5 Steps To Sell The Outcome,<br><span class="gold">Not Just The Offer.</span></h2>
+      <p>A simple visual flow to structure your sales conversations.</p>
+    </div>
+    <div style="display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 45px; color: var(--gold2); font-weight: 800; font-size: 13px;" class="reveal">
+      <span>EXPECTATION</span> <span style="color:#555">→</span>
+      <span>GAP</span> <span style="color:#555">→</span>
+      <span>REFRAME</span> <span style="color:#555">→</span>
+      <span>ALIGN</span> <span style="color:#555">→</span>
+      <span>CONFIDENCE</span> <span style="color:#555">→</span>
+      <span>DECISION</span>
+    </div>
+    <div class="grid3" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+      <div class="card reveal"><div class="icon">01</div><h3>Understand Expectations</h3><p>Understand what the prospect actually expects from the solution.</p></div>
+      <div class="card reveal"><div class="icon">02</div><h3>Identify The Gap</h3><p>Identify the difference between the prospect's expectation and what is actually required to achieve the desired outcome.</p></div>
+      <div class="card reveal"><div class="icon">03</div><h3>Reframe Expectations</h3><p>Help the prospect understand the realistic journey, requirements and responsibilities involved.</p></div>
+      <div class="card reveal"><div class="icon">04</div><h3>Align Value With Outcome</h3><p>Connect the offer to the outcome the prospect actually wants.</p></div>
+      <div class="card reveal"><div class="icon">05</div><h3>Create Decision Confidence</h3><p>Reduce uncertainty and help the prospect make a clearer buying decision.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow">SALES CLOSING MASTERMIND</div>
+      <h2>Expectation Selling Makes<br><span class="gold">Sales Closing Easier.</span></h2>
+      <p>Once expectations are aligned, the sales conversation becomes clearer. The Sales Closing Mastermind helps you turn that clarity into stronger sales conversations and better closing execution.</p>
+    </div>
+    <div class="card reveal">
+      <div class="checklist">
+        <div class="check"><i>✓</i><div><b>Handling Confusion</b><span>Remove delays from clients.</span></div></div>
+        <div class="check"><i>✓</i><div><b>Qualification</b><span>Qualify serious buyers early.</span></div></div>
+        <div class="check"><i>✓</i><div><b>High-Ticket Conversations</b><span>Close premium deals without discounting.</span></div></div>
+        <div class="check"><i>✓</i><div><b>Reduce Follow-ups</b><span>Create SOP-driven execution.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="card reveal" style="padding:0; overflow:hidden; border-radius:var(--radius);">
+      <img src="assets/expectation-selling-conversation.jpg" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Expectation Selling business conversation">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">BUSINESS BLUEPRINT</div>
+      <h2>Once You Can Sell It,<br><span class="gold">Build The Business To Deliver It.</span></h2>
+      <p>Expectation Selling creates the right promise and expectation. Business Blueprint creates the structure required to deliver that promise.</p>
+      <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:10px;">
+        <span class="pill">Offer Clarity</span>
+        <span class="pill">Roles</span>
+        <span class="pill">Workflows</span>
+        <span class="pill">Processes</span>
+        <span class="pill">Delivery</span>
+        <span class="pill">Follow-ups</span>
+        <span class="pill">Business Structure</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow">BUSINESS SYSTEMS</div>
+      <h2>Turn The Promise<br><span class="gold">Into A Repeatable System.</span></h2>
+      <p>Once expectations are correctly set and the sale is closed, systems help the business consistently deliver the promised outcome.</p>
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 25px; color: var(--gold2); font-weight: 800; font-size: 14px;">
+        <span>EXPECTATION <span style="color:#555">↓</span></span>
+        <span>SALE <span style="color:#555">↓</span></span>
+        <span>DELIVERY <span style="color:#555">↓</span></span>
+        <span>REPEATABLE SYSTEM</span>
+      </div>
+    </div>
+    <div class="card reveal" style="padding:0; overflow:hidden; border-radius:var(--radius);">
+      <img src="assets/decision-confidence.jpg" style="width:100%; height:100%; object-fit:cover; display:block;" alt="Sales conversation creating decision confidence">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="learn">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Inside the program</div>
+      <h2>What You Will <span class="gold">Learn</span></h2>
+      <p>Five practical modules built around business design, sales execution and systems.</p>
+    </div>
+    <div class="grid2">
+      <!-- 01 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_6_expectation_selling_1786528566314.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="Expectation Selling Model">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">01</span><span class="pill">EXPECTATION SELLING MODEL</span><h3>Expectation Selling Model</h3><p style="margin-top: -5px; margin-bottom: 15px; color: var(--gold2); font-size: 13px;">Learn how to align client expectations with the outcome you are selling.</p><p style="color:#aaa; font-size:14px; margin-top:10px;">Learn the framework for understanding client expectations, identifying the expectation gap, aligning the offer with the desired outcome, and creating decision confidence.</p></article>
+      
+      <!-- 02 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_3_sales_1786526081611.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="Sales Closing">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">02</span><span class="pill">SALES CLOSING</span><h3>ADDIE Model for Sales Closing</h3><ul><li>Remove confusion & delays from clients</li><li>Improve sales closing skills</li><li>Create SOP-driven execution</li></ul></article>
+      
+      <!-- 03 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_1_strategy_1786526036565.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="Business Design">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">03</span><span class="pill">BUSINESS BLUEPRINT</span><h3>What Is a Business Blueprint?</h3><ul><li>Why coaches & consultants should design their businesses</li><li>How systems create predictable growth</li><li>Random hustle vs. designed business</li></ul></article>
+      
+      <!-- 04 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_4_system_1786526252946.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="Systems">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">04</span><span class="pill">SYSTEM DESIGN</span><h3>System Design That Works Without You</h3><ul><li>Owner-free business model explained simply</li><li>Marketing → Sales → Operations → Follow-ups</li><li>How systems replace stress</li></ul></article>
+      
+      <!-- 05 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_5_transformation_1786526302660.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="High Ticket Sales">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">05</span><span class="pill">HIGH-TICKET SALES</span><h3>High-Ticket Sales Using the KSA Framework</h3><ul><li>Why clients say “Let me think”</li><li>How to qualify serious buyers</li><li>Close premium deals without begging or discounting</li></ul></article>
+        
+      <!-- 06 -->
+      <article class="card lesson reveal" style="padding-top: 0; overflow: hidden; position: relative;">
+        <div class="card-media" style="height: 280px; position: relative;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 60%, #111111 100%);"></div>
+          <img src="module_2_process_1786526056054.png" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; opacity: 0.85;" alt="Blueprint">
+        </div>
+        <span class="lesson-number" style="z-index: 2;">06</span><span class="pill">BLUEPRINT MAPPING</span><h3>How to Design Your Business Blueprint</h3><ul><li>Step-by-step business mapping</li><li>Roles, responsibilities & workflow clarity</li><li>Turning chaos into control</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Real Business Owner Stories</div>
+      <h2>See What Changes When Sales Conversations Start With The <span class="gold">Right Expectations.</span></h2>
+    </div>
+    
+    <div class="video-testimonials reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto 50px;">
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <iframe src="https://www.youtube.com/embed/elzO7GnWDtY?si=0nX1yhN0HcptMWTh" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <iframe src="https://www.youtube.com/embed/SR_lL9LmPJg?si=N7r0bXRRa1MAJ7Rb" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="slider reveal">
+      <div class="slides" id="slides">
+        <div class="slide center" style="display: flex; flex-direction: column; align-items: center;">
+          <img src="Pankaj Mehta.jpeg" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold2); margin-bottom: 20px;" alt="Pankaj Mehta" onerror="this.style.display='none'">
+          <p class="quote">“The coaching significantly improved my sales and leadership skills.”</p>
+          <div class="person">Pankaj Mehta</div>
+          <div class="location">Service Business Founder • Ahmedabad, India</div>
+        </div>
+        <div class="slide center" style="display: flex; flex-direction: column; align-items: center;">
+          <img src="Rakesh Bhaskar.jpeg" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold2); margin-bottom: 20px;" alt="Rakesh Bhaskar" onerror="this.style.display='none'">
+          <p class="quote">“Working with Mentor Krishna has been a game changer for my business growth.”</p>
+          <div class="person">Rakesh Bhaskar</div>
+          <div class="location">Financial Consultant • Gujrat - India</div>
+        </div>
+        <div class="slide center" style="display: flex; flex-direction: column; align-items: center;">
+          <img src="Neha Sharma.jpeg" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold2); margin-bottom: 20px;" alt="Neha Sharma" onerror="this.style.display='none'">
+          <p class="quote">“I simplified my sales process and reduced daily follow-ups within weeks.”</p>
+          <div class="person">Neha Sharma</div>
+          <div class="location">Marketing Consultant • Noida - India</div>
+        </div>
+        <div class="slide center" style="display: flex; flex-direction: column; align-items: center;">
+          <img src="Amit Verma.jpeg" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold2); margin-bottom: 20px;" alt="Amit Verma" onerror="this.style.display='none'">
+          <p class="quote">“The focus on systems completely changed how business operates without me every day.”</p>
+          <div class="person">Amit Verma</div>
+          <div class="location">Business Owner • Delhi - India</div>
+        </div>
+      </div>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="bonus reveal">
+      <div>
+        <span class="tag">LIVE ATTENDEE BONUS</span>
+        <h2 style="font-size:34px">Business Blueprint Playbook</h2>
+        <p class="muted" style="margin-top:10px">A practical digital guide to help you map your business and turn ideas into an operating blueprint.</p>
+      </div>
+      <div class="center"><div class="seats">ONLY <span>50 SEATS</span> LEFT</div><button class="btn" style="margin-top:15px" onclick="openModal()">GET MY SEAT</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Exclusive Bonuses</div>
+      <h2>Join Today. Get <span class="gold">More Value.</span></h2>
+      <p>Additional resources to help you implement what you learn immediately.</p>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="icon">▣</div><h3>Business Blueprint Worksheet</h3><p>Map the key components of your business and identify gaps.</p></div>
+      <div class="card reveal"><div class="icon">✓</div><h3>System Design Checklist</h3><p>A practical checklist for turning repeated work into processes.</p></div>
+      <div class="card reveal"><div class="icon">↗</div><h3>Sales Conversation Framework</h3><p>A framework to align expectations, improve qualification, and close better.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mentor">
+  <div class="container mentor">
+    <div class="portrait reveal" style="background: url('mentor.jpg') center/cover;"><div class="portrait-label">Kriishna Singhal · Founder, 10X Business Club</div></div>
+    <div class="reveal">
+      <div class="eyebrow">Meet Your Mentor</div>
+      <h2>Kriishna <span class="gold">Singhal</span></h2>
+      <p style="font-size:18px;color:#ddd;margin-top:15px">Learn The Framework Behind Expectation-Led Selling.</p>
+      <p class="muted" style="margin-top:15px; margin-bottom: -5px; font-weight:600;">Business Coach · High-Ticket Sales Expert · Business Systems Strategist</p>
+      <p class="muted" style="margin-top:18px">With 16+ years of hands-on experience working with entrepreneurs, service-based businesses, consultants and coaches, Kriishna helps businesses move from owner-dependent operations to system-driven growth.</p>
+      <div class="specialties">
+        <div class="specialty">Predictable sales systems</div>
+        <div class="specialty">Processes without daily supervision</div>
+        <div class="specialty">Automation frameworks</div>
+        <div class="specialty">Clarity & scalable growth</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section final">
+  <div class="container reveal">
+    <div class="eyebrow">Limited Seats</div>
+    <h2>Stop Explaining More. <span class="gold">Start Selling The Right Expectations.</span></h2>
+    <p>Learn the Expectation Selling Model and see how it connects with Sales Closing, Business Blueprint and Systems.</p>
+    <div class="countdown">
+      <div class="timebox"><b id="days">05</b><span>Days</span></div>
+      <div class="timebox"><b id="hours">00</b><span>Hours</span></div>
+      <div class="timebox"><b id="mins">00</b><span>Minutes</span></div>
+      <div class="timebox"><b id="secs">00</b><span>Seconds</span></div>
+    </div>
+    <button class="btn" style="font-size:16px;padding:18px 32px" onclick="openModal()">JOIN NOW <span>→</span></button>
+    <p class="small">Regular value <s>₹1,999</s> · Today <b style="color:var(--gold2)">99 only</b></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© 2026 10X Business Club. All rights reserved.</div>
+    <div>Business Systems · Sales · Growth</div>
+  </div>
+</footer>
+
+<div class="floating"><button class="btn" onclick="openModal()">LEARN EXPECTATION SELLING →</button></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal()" aria-label="Close">×</button>
+    <div class="eyebrow">Reserve Your Seat</div>
+    <h2 style="font-size:32px">Get Your <span class="gold">Access Now</span></h2>
+    <p class="muted" style="margin-top:10px">Enter your details and continue to registration.</p>
+    <div id="su-form-new-webinar-form-msrm3aes"></div>
+    <script>
+    (function() {
+      var container = document.getElementById('su-form-new-webinar-form-msrm3aes');
+      if (!container) return;
+
+      var primaryColor = '#d8ad45';
+      var primaryColorGradient = 'linear-gradient(135deg,#e7bd59,#b88726)';
+      var errorColor = '#ff5a5f';
+
+      var style = document.createElement('style');
+      style.innerHTML = 
+        '#su-form-new-webinar-form-msrm3aes { font-family: "DM Sans", sans-serif; color: #fff; margin-top: 20px; position: relative; }' +
+        '#su-form-new-webinar-form-msrm3aes * { box-sizing: border-box; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-form { display: grid; gap: 15px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-field { display: flex; flex-direction: column; gap: 6px; position: relative; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-label { font-size: 13px; font-weight: 500; color: #ccc; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-input-wrap { position: relative; display: flex; width: 100%; border-radius: 12px; border: 1px solid rgba(255,255,255,0.09); background: #080808; overflow: visible; transition: border-color 0.2s; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-input-wrap:focus-within { border-color: ' + primaryColor + '; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-input-wrap.su-error { border-color: ' + errorColor + '; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-input { flex: 1; min-width: 0; padding: 14px 15px; border: none; background: transparent; color: #fff; outline: none; font-family: inherit; font-size: 15px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-select { display: flex; align-items: center; gap: 6px; padding: 0 12px; border-right: 1px solid rgba(255,255,255,0.09); cursor: pointer; user-select: none; background: transparent; color: #fff; font-size: 14px; position: relative; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-select:hover { background: rgba(255,255,255,0.02); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-flag { width: 24px; height: 16px; object-fit: cover; border-radius: 2px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-dial-code { color: #ccc; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-arrow { font-size: 10px; color: #666; margin-left: 2px; transition: transform 0.2s; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-arrow.open { transform: rotate(180deg); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-dropdown { position: absolute; top: 100%; left: 0; right: 0; margin-top: 4px; background: #111; border: 1px solid rgba(216,173,69,0.35); border-radius: 12px; z-index: 1000; display: none; flex-direction: column; max-height: 250px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); overflow: hidden; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-dropdown.open { display: flex; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-search-box { padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.09); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-search-input { width: 100%; padding: 8px 12px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.09); background: #000; color: #fff; outline: none; font-size: 13px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-search-input:focus { border-color: ' + primaryColor + '; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-list { flex: 1; overflow-y: auto; padding: 5px 0; list-style: none; margin: 0; scrollbar-width: thin; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-list::-webkit-scrollbar { width: 6px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 3px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-item { display: flex; align-items: center; gap: 10px; padding: 8px 15px; cursor: pointer; transition: background 0.15s; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-item:hover { background: rgba(255,255,255,0.05); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-item-name { flex: 1; font-size: 13px; color: #ddd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-country-item-dial { font-size: 13px; color: #888; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-no-results { padding: 15px; text-align: center; color: #666; font-size: 13px; display: none; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-error-msg { color: ' + errorColor + '; font-size: 12px; display: none; margin-top: 2px; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-btn { margin-top: 10px; width: 100%; display: inline-flex; align-items: center; justify-content: center; padding: 16px 26px; border-radius: 999px; border: 1px solid rgba(216,173,69,0.55); background: ' + primaryColorGradient + '; color: #080808; font-weight: 800; font-family: inherit; font-size: 15px; cursor: pointer; transition: 0.25s; box-shadow: 0 10px 35px rgba(216,173,69,0.16); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-btn:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 0 16px 45px rgba(216,173,69,0.28); }' +
+        '#su-form-new-webinar-form-msrm3aes .su-btn:disabled { opacity: 0.7; cursor: not-allowed; transform: none; box-shadow: none; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-banner { padding: 12px; border-radius: 8px; margin-bottom: 15px; font-size: 14px; display: none; text-align: center; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-error-banner { background: rgba(255,90,95,0.1); border: 1px solid rgba(255,90,95,0.3); color: ' + errorColor + '; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-success-view { display: none; text-align: center; padding: 40px 20px; animation: su-fade-in 0.5s ease; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-success-icon { font-size: 64px; color: ' + primaryColor + '; margin-bottom: 20px; line-height: 1; }' +
+        '#su-form-new-webinar-form-msrm3aes .su-success-msg { font-size: 18px; color: #fff; font-weight: 500; margin-bottom: 20px; }' +
+        '@keyframes su-fade-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }';
+      document.head.appendChild(style);
+
+      var countries = [
+        {code:"AF",name:"Afghanistan",dial:"+93"},{code:"AL",name:"Albania",dial:"+355"},{code:"DZ",name:"Algeria",dial:"+213"},{code:"AR",name:"Argentina",dial:"+54"},{code:"AU",name:"Australia",dial:"+61"},{code:"AT",name:"Austria",dial:"+43"},{code:"BD",name:"Bangladesh",dial:"+880"},{code:"BE",name:"Belgium",dial:"+32"},{code:"BR",name:"Brazil",dial:"+55"},{code:"CA",name:"Canada",dial:"+1"},{code:"CL",name:"Chile",dial:"+56"},{code:"CN",name:"China",dial:"+86"},{code:"CO",name:"Colombia",dial:"+57"},{code:"EG",name:"Egypt",dial:"+20"},{code:"FR",name:"France",dial:"+33"},{code:"DE",name:"Germany",dial:"+49"},{code:"GR",name:"Greece",dial:"+30"},{code:"HK",name:"Hong Kong",dial:"+852"},{code:"IN",name:"India",dial:"+91"},{code:"ID",name:"Indonesia",dial:"+62"},{code:"IE",name:"Ireland",dial:"+353"},{code:"IL",name:"Israel",dial:"+972"},{code:"IT",name:"Italy",dial:"+39"},{code:"JP",name:"Japan",dial:"+81"},{code:"KE",name:"Kenya",dial:"+254"},{code:"MY",name:"Malaysia",dial:"+60"},{code:"MX",name:"Mexico",dial:"+52"},{code:"NP",name:"Nepal",dial:"+977"},{code:"NL",name:"Netherlands",dial:"+31"},{code:"NZ",name:"New Zealand",dial:"+64"},{code:"NG",name:"Nigeria",dial:"+234"},{code:"PK",name:"Pakistan",dial:"+92"},{code:"PH",name:"Philippines",dial:"+63"},{code:"PL",name:"Poland",dial:"+48"},{code:"PT",name:"Portugal",dial:"+351"},{code:"QA",name:"Qatar",dial:"+974"},{code:"RU",name:"Russia",dial:"+7"},{code:"SA",name:"Saudi Arabia",dial:"+966"},{code:"SG",name:"Singapore",dial:"+65"},{code:"ZA",name:"South Africa",dial:"+27"},{code:"KR",name:"South Korea",dial:"+82"},{code:"ES",name:"Spain",dial:"+34"},{code:"LK",name:"Sri Lanka",dial:"+94"},{code:"SE",name:"Sweden",dial:"+46"},{code:"CH",name:"Switzerland",dial:"+41"},{code:"TW",name:"Taiwan",dial:"+886"},{code:"TH",name:"Thailand",dial:"+66"},{code:"TR",name:"Turkey",dial:"+90"},{code:"UA",name:"Ukraine",dial:"+380"},{code:"AE",name:"United Arab Emirates",dial:"+971"},{code:"GB",name:"United Kingdom",dial:"+44"},{code:"US",name:"United States",dial:"+1"},{code:"VN",name:"Vietnam",dial:"+84"},{code:"ZW",name:"Zimbabwe",dial:"+263"}
+      ];
+
+      var html = 
+        '<div class="su-banner su-error-banner" id="su-err-api"></div>' +
+        '<form class="su-form" id="su-new-form" novalidate>' +
+          '<div class="su-field">' +
+            '<label class="su-label" for="su-single_line">Full Name</label>' +
+            '<div class="su-input-wrap" id="wrap-single_line">' +
+              '<input type="text" id="su-single_line" name="single_line" autocomplete="name" class="su-input" placeholder="Type your Name&hellip;" required>' +
+            '</div>' +
+            '<div class="su-error-msg" id="msg-single_line">Please enter your name.</div>' +
+          '</div>' +
+          '<div class="su-field">' +
+            '<label class="su-label" for="su-phone">Phone</label>' +
+            '<div class="su-input-wrap" id="wrap-phone">' +
+              '<div class="su-country-select" id="su-country-toggle">' +
+                '<img src="https://purecatamphetamine.github.io/country-flag-icons/3x2/IN.svg" alt="IN" class="su-flag" id="su-selected-flag" onerror="this.style.display=\'none\'">' +
+                '<span class="su-dial-code" id="su-selected-dial">+91</span>' +
+                '<span class="su-arrow" id="su-dropdown-arrow">&#9660;</span>' +
+              '</div>' +
+              '<input type="tel" id="su-phone" name="phone" autocomplete="tel" inputmode="tel" class="su-input" placeholder="+1 (555) 000-0000" required>' +
+            '</div>' +
+            '<div class="su-dropdown" id="su-country-dropdown">' +
+              '<div class="su-search-box">' +
+                '<input type="text" id="su-country-search" class="su-search-input" placeholder="Search country...">' +
+              '</div>' +
+              '<ul class="su-country-list" id="su-country-list"></ul>' +
+              '<div class="su-no-results" id="su-no-results">No countries found</div>' +
+            '</div>' +
+            '<div class="su-error-msg" id="msg-phone">Please enter a valid phone number.</div>' +
+          '</div>' +
+          '<div class="su-field">' +
+            '<label class="su-label" for="su-email">Email</label>' +
+            '<div class="su-input-wrap" id="wrap-email">' +
+              '<input type="email" id="su-email" name="email" autocomplete="email" class="su-input" placeholder="@gmail.com" required>' +
+            '</div>' +
+            '<div class="su-error-msg" id="msg-email">Please enter a valid email address.</div>' +
+          '</div>' +
+          '<button type="submit" id="su-submit-btn" class="su-btn">Submit</button>' +
+        '</form>' +
+        '<div class="su-success-view" id="su-success-container">' +
+          '<div class="su-success-icon">&#10003;</div>' +
+          '<div class="su-success-msg" id="su-success-text">Thank you for your submission!</div>' +
+        '</div>';
+      
+      container.innerHTML = html;
+
+      var form = document.getElementById('su-new-form');
+      var submitBtn = document.getElementById('su-submit-btn');
+      var apiBanner = document.getElementById('su-err-api');
+      var successView = document.getElementById('su-success-container');
+      var successText = document.getElementById('su-success-text');
+
+      var toggle = document.getElementById('su-country-toggle');
+      var dropdown = document.getElementById('su-country-dropdown');
+      var arrow = document.getElementById('su-dropdown-arrow');
+      var searchInput = document.getElementById('su-country-search');
+      var countryList = document.getElementById('su-country-list');
+      var noResults = document.getElementById('su-no-results');
+      var selectedFlag = document.getElementById('su-selected-flag');
+      var selectedDial = document.getElementById('su-selected-dial');
+
+      var currentDialCode = '+91';
+      var isSubmitting = false;
+
+      function renderCountries(list) {
+        countryList.innerHTML = '';
+        if (list.length === 0) {
+          noResults.style.display = 'block';
+        } else {
+          noResults.style.display = 'none';
+          for (var i=0; i<list.length; i++) {
+            var c = list[i];
+            var li = document.createElement('li');
+            li.className = 'su-country-item';
+            li.innerHTML = '<img src="https://purecatamphetamine.github.io/country-flag-icons/3x2/' + c.code + '.svg" alt="'+c.code+'" class="su-flag" onerror="this.style.display=\'none\'">' +
+                           '<span class="su-country-item-name">' + c.name + '</span>' +
+                           '<span class="su-country-item-dial">' + c.dial + '</span>';
+            (function(item) {
+              li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                setCountry(item);
+                closeDropdown();
+              });
+            })(c);
+            countryList.appendChild(li);
+          }
+        }
+      }
+
+      function setCountry(c) {
+        selectedFlag.src = 'https://purecatamphetamine.github.io/country-flag-icons/3x2/' + c.code + '.svg';
+        selectedFlag.style.display = 'block';
+        selectedFlag.alt = c.code;
+        selectedDial.innerText = c.dial;
+        currentDialCode = c.dial;
+      }
+
+      function openDropdown() {
+        dropdown.classList.add('open');
+        arrow.classList.add('open');
+        searchInput.value = '';
+        renderCountries(countries);
+        setTimeout(function(){ searchInput.focus(); }, 50);
+      }
+      function closeDropdown() {
+        dropdown.classList.remove('open');
+        arrow.classList.remove('open');
+      }
+
+      toggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (dropdown.classList.contains('open')) closeDropdown();
+        else openDropdown();
+      });
+      dropdown.addEventListener('click', function(e){ e.stopPropagation(); });
+      document.addEventListener('click', function(){ closeDropdown(); });
+
+      searchInput.addEventListener('input', function() {
+        var q = this.value.toLowerCase().trim();
+        var filtered = [];
+        for (var i=0; i<countries.length; i++) {
+          var c = countries[i];
+          if (c.name.toLowerCase().indexOf(q)>-1 || c.code.toLowerCase().indexOf(q)>-1 || c.dial.indexOf(q)>-1) {
+            filtered.push(c);
+          }
+        }
+        renderCountries(filtered);
+      });
+
+      renderCountries(countries);
+
+      function detectCountry() {
+        var to = 3500;
+        var r1 = new XMLHttpRequest();
+        r1.timeout = to;
+        r1.open('GET', 'https://get.geojs.io/v1/ip/country.json', true);
+        r1.onload = function() {
+          try {
+            var res = JSON.parse(r1.responseText);
+            if (res.country) return applyDetectedCode(res.country);
+            fallback1();
+          } catch(e) { fallback1(); }
+        };
+        r1.ontimeout = fallback1;
+        r1.onerror = fallback1;
+        r1.send();
+
+        function fallback1() {
+          var r2 = new XMLHttpRequest();
+          r2.timeout = to;
+          r2.open('GET', 'https://ipapi.co/json/', true);
+          r2.onload = function() {
+            try {
+              var res = JSON.parse(r2.responseText);
+              if (res.country_code) return applyDetectedCode(res.country_code);
+              fallback2();
+            } catch(e) { fallback2(); }
+          };
+          r2.ontimeout = fallback2;
+          r2.onerror = fallback2;
+          r2.send();
+        }
+
+        function fallback2() {
+          var r3 = new XMLHttpRequest();
+          r3.timeout = to;
+          r3.open('GET', 'https://ipwho.is/', true);
+          r3.onload = function() {
+            try {
+              var res = JSON.parse(r3.responseText);
+              if (res.country_code) applyDetectedCode(res.country_code);
+            } catch(e) {}
+          };
+          r3.send();
+        }
+
+        function applyDetectedCode(code) {
+          code = code.toUpperCase();
+          for(var i=0; i<countries.length; i++) {
+            if (countries[i].code === code) {
+              setCountry(countries[i]);
+              break;
+            }
+          }
+        }
+      }
+      detectCountry();
+
+      function showError(id, show) {
+        var wrap = document.getElementById('wrap-' + id);
+        var msg = document.getElementById('msg-' + id);
+        if (show) {
+          wrap.className = 'su-input-wrap su-error';
+          msg.style.display = 'block';
+        } else {
+          wrap.className = 'su-input-wrap';
+          msg.style.display = 'none';
+        }
+      }
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        if (isSubmitting) return;
+
+        apiBanner.style.display = 'none';
+        
+        var nameVal = document.getElementById('su-single_line').value.trim();
+        var phoneVal = document.getElementById('su-phone').value.trim();
+        var emailVal = document.getElementById('su-email').value.trim();
+
+        var isValid = true;
+        var firstErr = null;
+
+        if (!nameVal) {
+          showError('single_line', true);
+          isValid = false;
+          if (!firstErr) firstErr = 'su-single_line';
+        } else {
+          showError('single_line', false);
+        }
+
+        var pClean = phoneVal.replace(/\D/g, '');
+        if (!pClean) {
+          showError('phone', true);
+          isValid = false;
+          if (!firstErr) firstErr = 'su-phone';
+        } else {
+          showError('phone', false);
+        }
+
+        if (!emailVal || !/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(emailVal)) {
+          showError('email', true);
+          isValid = false;
+          if (!firstErr) firstErr = 'su-email';
+        } else {
+          showError('email', false);
+        }
+
+        if (!isValid) {
+          var el = document.getElementById(firstErr);
+          if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            el.focus();
+          }
+          return;
+        }
+
+        isSubmitting = true;
+        submitBtn.disabled = true;
+        submitBtn.innerText = 'Sending…';
+
+        var intPhone = currentDialCode + pClean;
+
+        var payload = {
+          subAccountId: "bed6f2a0-c6d7-4462-a381-ff5bcff0680f",
+          formId: "610812a8-ceab-4024-89f4-aee2e7791896",
+          answers: {
+            "single_line": nameVal,
+            "phone": intPhone,
+            "email": emailVal
+          },
+          meta: {
+            referrer: document.referrer,
+            landingPage: location.href
+          }
+        };
+
+        var xhr = new XMLHttpRequest();
+        xhr.open('POST', 'https://myappzbackend.com/functions/v1/form-api', true);
+        xhr.setRequestHeader('Content-Type', 'application/json');
+        xhr.setRequestHeader('apikey', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIn0.CJ12IdcxndQO5Ptx2zFbJpE39RwK9bBAi8QkUKqbcIs');
+        
+        xhr.onload = function() {
+          try {
+            var res = JSON.parse(xhr.responseText);
+            if (res.success) {
+              if (typeof fbq === 'function') {
+                fbq('track', 'Lead');
+                fbq('track', 'InitiateCheckout');
+              }
+              if (res.redirect) {
+                if (res.redirect_target === 'top') {
+                  window.top.location.href = res.redirect;
+                } else {
+                  window.location.href = res.redirect;
+                }
+              } else {
+                form.style.display = 'none';
+                if (res.message) successText.innerText = res.message;
+                successView.style.display = 'block';
+              }
+            } else {
+              apiBanner.innerText = res.error || 'An error occurred';
+              apiBanner.style.display = 'block';
+              submitBtn.disabled = false;
+              submitBtn.innerText = 'Submit';
+              isSubmitting = false;
+            }
+          } catch(e) {
+            apiBanner.innerText = 'Server error. Please try again.';
+            apiBanner.style.display = 'block';
+            submitBtn.disabled = false;
+            submitBtn.innerText = 'Submit';
+            isSubmitting = false;
+          }
+        };
+        xhr.onerror = function() {
+          apiBanner.innerText = 'Network error. Please check your connection.';
+          apiBanner.style.display = 'block';
+          submitBtn.disabled = false;
+          submitBtn.innerText = 'Submit';
+          isSubmitting = false;
+        };
+        xhr.send(JSON.stringify(payload));
+      });
+    })();
+    </script>
+  </div>
+</div>
+
+<div class="modal" id="checkout-modal" role="dialog" aria-modal="true">
+  <div class="modal-box checkout-modal-box">
+    <button class="close" onclick="closeCheckoutModal()" aria-label="Close">×</button>
+    <div style="flex-shrink: 0;">
+      <div class="eyebrow">10X BUSINESS CLUB</div>
+      <h2 style="font-size: clamp(24px, 4vw, 32px); line-height: 1.2;">Reserve Your Seat</h2>
+      <p class="muted" style="margin-top:5px; font-size: 14px;">10X Business Blueprint + Sales Closing Mastermind</p>
+      <div style="font-size: 24px; font-family: Manrope; color: var(--gold2); font-weight: 800; margin: 10px 0 20px;">₹99</div>
+    </div>
+    <div class="checkout-modal-content">
+      <iframe
+        src="https://pay.10xbusiness.club/checkout/product/59dd9c0f-caf6-410e-909a-60b986df5001"
+        title="10X Business Club Secure Checkout"
+        class="checkout-iframe"
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<script>
+const modal=document.getElementById('modal');
+const checkoutModal=document.getElementById('checkout-modal');
+function openModal(){modal.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const fn=document.getElementById('su-single_line');if(fn)fn.focus();},100);}
+function closeModal(){
+  modal.classList.remove('open');
+  document.body.style.overflow='';
+}
+function openCheckoutModal(){if(modal.classList.contains('open'))closeModal();checkoutModal.classList.add('open');document.body.style.overflow='hidden';}
+function closeCheckoutModal(){checkoutModal.classList.remove('open');document.body.style.overflow='';}
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+checkoutModal.addEventListener('click',e=>{if(e.target===checkoutModal)closeCheckoutModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCheckoutModal();}});
+
+/* Reveal animations */
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   if(entry.target.id === 'program' && !window.hasViewedContent) {
+     window.hasViewedContent = true;
+     if(typeof fbq === 'function') fbq('track', 'ViewContent');
+   }
+   observer.unobserve(entry.target);
+  }
+ })
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+/* Testimonials */
+const slides=document.getElementById('slides');
+const total=slides.children.length;
+const dots=document.getElementById('dots');
+let current=0;
+for(let i=0;i<total;i++){
+ const d=document.createElement('button');d.className='dotbtn'+(i===0?' active':'');
+ d.onclick=()=>goSlide(i);dots.appendChild(d);
+}
+function goSlide(i){
+ current=i;slides.style.transform=`translateX(-${i*100}%)`;
+ document.querySelectorAll('.dotbtn').forEach((d,n)=>d.classList.toggle('active',n===i));
+}
+setInterval(()=>goSlide((current+1)%total),5000);
+
+/* Countdown - set to 05 Augus   2026, 11:11 AM */
+const target=new Date('2026-08-19T19:00:00+05:30').getTime();
+function countdown(){
+ let diff=target-Date.now();
+ if(isNaN(diff) || diff<0) diff=0;
+ const d=Math.floor(diff/86400000);diff%=86400000;
+ const h=Math.floor(diff/3600000);diff%=3600000;
+ const m=Math.floor(diff/60000);diff%=60000;
+ const s=Math.floor(diff/1000);
+ document.getElementById('days').textContent=String(d).padStart(2,'0');
+ document.getElementById('hours').textContent=String(h).padStart(2,'0');
+ document.getElementById('mins').textContent=String(m).padStart(2,'0');
+ document.getElementById('secs').textContent=String(s).padStart(2,'0');
+}
+countdown();setInterval(countdown,1000);
+</script>
+</body>
+</html>
